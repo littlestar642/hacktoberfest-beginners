@@ -3,6 +3,12 @@
  - Bio: Traveller && Foodie && Web Developer === true
  - GitHub: [littlestar642](https://github.com/littlestar642) 
 
+
+#### Name: [Viraj Jadhav](https://github.com/DeveloperViraj)
+ - Place: Pune, Maharashtra, India
+ - Bio: Full-Stack Developer
+ - GitHub: [DeveloperViraj](https://github.com/DeveloperViraj)
+
 #### Name: [Romy Werksma](https://github.com/flixie)
  - Place: Groningen, The Netherlands
  - Bio: #Liefde
