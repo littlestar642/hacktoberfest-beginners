@@ -147,3 +147,8 @@
  - Place: Surat, Gujarat, India
  - Bio: Coder, Android Developer
  - GitHub: [Ujjwal0501](https://github.com/Ujjwal0501)
+
+ #### Name: [Abhinav Kaushik](https://github.com/JeffTunner)
+ - Place: Ghaziabad, Uttar Pradesh, India
+ - Bio: Mechanical Engineering student, frontend developer
+ - GitHub: [JeffTunner](https://github.com/JeffTunner)
