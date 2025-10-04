@@ -20,7 +20,7 @@ Hacktoberfest is a month-long celebration of open source software run by [Digita
 
 ## Simple to Register
 
-Ensure that you have a github profile. If not, make it asap.
+Ensure that you have a GitHub profile. If not, create one as soon as possible.
 
 Register [here](https://hacktoberfest.digitalocean.com/). Submit a PR to any public GitHub repository. Quality contributions are encouraged! You can look for [open issues labeled "Hacktoberfest"](https://github.com/search?p=2&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues) for inspiration.
 
@@ -31,7 +31,7 @@ This project is mainly divided into five tasks that you need to do and will help
 1. Firstly, Add your name to the contributor list in the [CONTRIBUTORS.md](https://github.com/littlestar642/hacktoberfest-beginners/blob/master/CONTRIBUTORS.md) markdown page. 
 2. Add a markdown page in [profiles](https://github.com/littlestar642/hacktoberfest-beginners/tree/master/profiles) directory that has your brief profile.
 3. Add a description and a link to any external resource that you find useful and would want to share with the community. Write this in a markdown file and add it to [resources](https://github.com/littlestar642/hacktoberfest-beginners/tree/master/resources) directory.
-4. Write a `hello World` script in your favourite language and add it to the `Program` directory. Choose the language directory that you have used and make a new one if it's not already available.
+4. Write a `Hello World` script in your favourite programming language and add it to the `Program` directory. Choose the language directory that you have used and make a new one if it's not already available.
 5. Add your code to a common webpage that shows all the contributors and their profiles.
 
 Choose one or all 5, make a pull request for your work and wait for it to be merged!
@@ -59,8 +59,8 @@ Choose one or all 5, make a pull request for your work and wait for it to be mer
 ## Prizes and Goodies
 
 Hacktoberfest comes with great prizes and goodies that you can show off to your friends and peers. Prizes include
- * Limited Edition Hacktoberfest T-Shirt
- * Stickers for your laptops
+ -👕Limited Edition Hacktoberfest T-Shirt
+ -🎟️Stickers for your laptops
  
 For more details do read official [faq's](https://hacktoberfest.digitalocean.com/faq) to clear all your doubts regarding hacktoberfest.
 
