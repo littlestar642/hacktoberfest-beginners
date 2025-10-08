@@ -147,3 +147,9 @@
  - Place: Surat, Gujarat, India
  - Bio: Coder, Android Developer
  - GitHub: [Ujjwal0501](https://github.com/Ujjwal0501)
+
+#### Name: [Lakshay Singh Rathore](https://github.com/L-S-R)
+ - Place: Kishangarh, Rajasthan, India
+ - Bio: Student & Open Source Enthusiast
+ - Github: https://github.com/L-S-R
+
