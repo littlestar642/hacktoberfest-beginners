@@ -131,7 +131,12 @@
 #### Name: [Gourav Somani](https://github.com/gouravsomani)
  - Place: Surat, Gujarat, India
  - Bio: Frontend web developer
- - GitHub: [gouravsomani](https://github.com/gouravsomani) 
+ - GitHub: [gouravsomani](https://github.com/gouravsomani)
+
+#### Name: [Ayushi Maurya](https://github.com/Ayushi-Maurya2904)
+- Place : Lucknow, Uttar Pradesh, India
+- Bio: First Year B.Tech Student
+- GitHub: [Ayushi-Maurya2904](https://github.com/Ayushi-Maurya2904)
 
 #### Name: [Jenim Patel](https://github.com/Jenimpatel)
  - Place: Surat, Gujarat, India
