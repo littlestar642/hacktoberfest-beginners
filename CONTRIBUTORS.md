@@ -118,6 +118,12 @@
  - Bio: Emerging as a Machine Learning Developer and a regular Competitive Coder.
  - GitHub: [rajshah9914](https://github.com/rajshah9914)
 
+
+#### Name: [Gangaparameshwari.D](https://github.com/Gangaparameshwari07)
+ - Place: Bengaluru, Karnataka, India
+ - Bio: ML developer
+ - GitHub: [Gangaparameshwari07](https://github.com/Gangaparameshwari07)
+
 #### Name: [Shravankumar Shetty](https://github.com/shravankumar9892)
  - Place: Surat, Gujarat, India
  - Bio: Cricketer && Entrepreneur enthusiast && ML developer === true
