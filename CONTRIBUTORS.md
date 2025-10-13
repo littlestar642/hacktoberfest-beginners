@@ -147,3 +147,8 @@
  - Place: Surat, Gujarat, India
  - Bio: Coder, Android Developer
  - GitHub: [Ujjwal0501](https://github.com/Ujjwal0501)
+
+### Name: [Ayushi Kumari Shaw] (https://github.com/Kshawayushi28)
+- Place: Raniganj, West Bengal, India
+- Bio: Aspiring Web Developer, UI/UX Designer
+- Github: [Kshawayushi28] (https://github.com/Kshawayushi28)
