@@ -147,3 +147,9 @@
  - Place: Surat, Gujarat, India
  - Bio: Coder, Android Developer
  - GitHub: [Ujjwal0501](https://github.com/Ujjwal0501)
+
+#### Name: [Aditi Tripathii](https://github.com/Aditi-Tripathii)
+ - Place: Kanpur, Uttar Pradesh, India
+ - Bio: Btech Cse 1st year undergrad
+ - GitHub: [Aditi Tripathii](https://github.com/Aditi-Tripathii)   
+
